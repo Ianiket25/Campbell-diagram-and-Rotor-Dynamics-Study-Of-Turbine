@@ -1,0 +1,1 @@
+# Campbell-diagram-and-Rotor-Dynamics-Study-Of-Turbine
